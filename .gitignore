@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & Conda
+.venv/
+venv/
+ENV/
+env/
+conda-meta/
+*.egg-info/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# IDE & OS files
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local runtime storage, caches & uploads
+qdrant_storage/
+data/sample_images/*.jpg
+data/sample_images/*.jpeg
+data/sample_images/*.png
+!data/sample_images/.gitkeep
+*.log
+
+# Optional: uncomment if you prefer regenerating model/scaler on startup
+# app/scaler_params.json
+# *.pt
+# *.pth

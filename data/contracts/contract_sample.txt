@@ -1,0 +1,5 @@
+SERVICE LEVEL AGREEMENT (SLA) & VENDOR COMPLIANCE CONTRACT
+    Vendor: Global Logistics Corp
+    Clause 14.2: Penalty for Late Shipment. A 5% invoice deduction will be applied per day of unexcused delay beyond the agreed delivery window.
+    Clause 18.1: Port Congestion Protocol. If port congestion index exceeds 0.70, mandatory backup shipping lanes must be activated within 24 hours.
+    Clause 22.4: Force Majeure. Weather anomalies and natural disasters exempt suppliers from penalties provided formal notice is given within 12 hours.
