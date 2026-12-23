@@ -9,7 +9,7 @@ qdrant-client==1.8.0
 langchain-groq==0.1.0
 langgraph==0.0.26
 python-multipart==0.0.9
-pillow==10.2.0
+pillow>=11.0.0
 pandas==2.2.1
 faker==24.0.0
 sentence-transformers==2.5.1 
